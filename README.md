@@ -6,20 +6,20 @@ A structured roadmap for learning MongoDB from fundamentals to advanced database
 
 ## 01. MongoDB Fundamentals
 
-- [ ] What is MongoDB?
-- [ ] What is NoSQL?
-- [ ] SQL vs NoSQL
-- [ ] MongoDB use cases
-- [ ] MongoDB architecture
-- [ ] Documents
-- [ ] Collections
-- [ ] Databases
-- [ ] BSON
-- [ ] JSON vs BSON
-- [ ] ObjectId
-- [ ] MongoDB Atlas
-- [ ] MongoDB Compass
-- [ ] MongoDB Shell (`mongosh`)
+- [ ] [What is MongoDB?](01-fundamentals/what-is-mongodb.md)
+- [ ] [What is NoSQL?](01-fundamentals/what-is-nosql.md)
+- [ ] [SQL vs NoSQL](01-fundamentals/sql-vs-nosql.md)
+- [ ] [MongoDB use cases](01-fundamentals/mongodb-use-cases.md)
+- [ ] [MongoDB architecture](01-fundamentals/mongodb-architecture.md)
+- [ ] [Documents](01-fundamentals/documents.md)
+- [ ] [Collections](01-fundamentals/collections.md)
+- [ ] [Databases](01-fundamentals/databases.md)
+- [ ] [BSON](01-fundamentals/bson.md)
+- [ ] [JSON vs BSON](01-fundamentals/json-vs-bson.md)
+- [ ] [ObjectId](01-fundamentals/objectid.md)
+- [ ] [MongoDB Atlas](01-fundamentals/mongodb-atlas.md)
+- [ ] [MongoDB Compass](01-fundamentals/mongodb-compass.md)
+- [ ] [MongoDB Shell (`mongosh`)](01-fundamentals/mongodb-shell.md)
 
 ---
 
